@@ -8,6 +8,7 @@ TP d’informatique graphique en BUT Informatique, 3e année. Le projet utilise 
 | --- | --- | --- |
 | Préliminaires · Afficher une image | `image.py` | Charger une image avec `imread`, vérifier qu’elle a été lue et l’ouvrir dans une fenêtre OpenCV. |
 | Question 0 · Lire un flux vidéo | `video.py`, `flux_video.py` | Capturer une première image de la webcam, puis lire les images en boucle pour afficher la vidéo en direct. La touche Échap ferme le flux. |
+| Création d’images · Motifs diagonaux | `creation_image.py` | Génère deux images de 512 × 256 pixels à partir de la somme des coordonnées de chaque pixel. Un cosinus produit les bandes en niveaux de gris. Des fréquences différentes sur les canaux bleu, vert et rouge produisent les bandes multicolores. |
 | Question 1 · Créer une image blanche | `question1.py` | Construire une matrice de 256 lignes et 512 colonnes avec un seul canal en 16 bits. La valeur 65 535 représente le blanc. `creation_image.py` illustre aussi la génération de motifs en niveaux de gris et en couleur. |
 | Question 2 · Créer un damier | `question2.py` | Reprendre le format de la question 1 et alterner des cases à 0 et à 65 535 pour obtenir un damier noir et blanc. |
 | Question 3 · Créer un négatif | `question3.py` | Convertir une image couleur en niveaux de gris, inverser les intensités en calculant 255 moins la valeur de chaque pixel, puis enregistrer le négatif avec `imwrite`. |
